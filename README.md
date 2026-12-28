@@ -1,6 +1,6 @@
 # Hi, I'm Bruno De Souza
 
-I'm a Computer Science student at the University of Texas at Arlington, with an expected graduation in May 2027. I build Android applications, Java games, and websites, with an interest in data modeling and object-oriented design.
+I'm a Computer Science student at the University of Texas at Arlington, with an expected graduation in May 2028! I build Android applications, Java applications, and websites, with an interest in data modeling and object-oriented design.
 
 [View my portfolio](https://brunogdzz.github.io/brunogdzz/) · [Résumé](https://brunogdzz.github.io/brunogdzz/resume.pdf)
 

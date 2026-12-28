@@ -1,9 +1,6 @@
 # Hi, I'm Bruno De Souza
 
 I'm a Computer Science student at the University of Texas at Arlington, with an expected graduation in May 2028! I build Android applications, Java applications, and websites, with an interest in data modeling and object-oriented design.
-=======
-I'm a Computer Science student at the University of Texas at Arlington, with an expected graduation in May 2028. I build Android applications, Java applications, and websites, with an interest in data modeling and object-oriented design.
-
 
 [View my portfolio](https://brunogdzz.github.io/brunogdzz/) · [Résumé](https://brunogdzz.github.io/brunogdzz/resume.pdf)
 
@@ -15,6 +12,7 @@ I'm a Computer Science student at the University of Texas at Arlington, with an 
 
 ## Selected projects
 
+- [**Crock Security**](https://brunogdzz.github.io/brunogdzz/projects/crock-security/) — A multi-camera security team project; my work covered the frontend, camera hardware, Firebase authentication, and Tailscale.
 - [**Auction 6**](https://brunogdzz.github.io/brunogdzz/projects/auction6/) — An Android app for listing, bidding on, and buying car parts, built with Kotlin, Jetpack Compose, and Room.
 - [**Robots Recreation**](https://brunogdzz.github.io/brunogdzz/projects/robots-recreation/) — A turn-based Java game with a Swing desktop interface.
 - [**abUTA**](https://brunogdzz.github.io/brunogdzz/projects/abuta/) — A Java command-line social platform with threaded posts and private messages.

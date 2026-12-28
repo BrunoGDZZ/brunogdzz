@@ -7,7 +7,7 @@ title: Bruno De Souza | Computer Science Student
   <div class="hero-text">
     <h1>Hi, I’m Bruno</h1>
     <p>
-      Computer Science student at the University of Texas at Arlington (Expected Class of 2027),
+      Computer Science student at the University of Texas at Arlington (Expected Class of 2028),
       focused on software engineering and building practical, well-structured applications.
     </p>
 

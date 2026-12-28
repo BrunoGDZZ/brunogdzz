@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark light">
+  <title>Crock Security — Bruno De Souza</title><meta name="description" content="Crock Security is a multi-camera security team project. Bruno De Souza contributed the frontend, camera hardware, Firebase authentication, and Tailscale connectivity."><meta name="theme-color" content="#101827">
+  <link rel="icon" href="../../assets/images/monogram.svg" type="image/svg+xml"><link rel="stylesheet" href="../../style.css">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('bruno-theme')||'dark'}catch(e){}</script><script src="../../script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><nav class="nav wrap" aria-label="Main navigation">
+    <a class="brand" href="../../" aria-label="Bruno De Souza, home"><img src="../../assets/images/monogram.svg" alt="" width="36" height="36"><span>Bruno De Souza<span class="brand-dot">.</span></span></a>
+    <div class="nav-links" id="nav-links"><a href="../../#projects" aria-current="page">Work</a><a href="../../#about">About</a><a href="../../#contact">Contact <span aria-hidden="true">↗</span></a></div>
+    <div class="nav-actions"><button class="theme-toggle icon-button" type="button" aria-label="Switch to light theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button><button class="menu-toggle icon-button" type="button" aria-label="Open navigation" aria-controls="nav-links" aria-expanded="false"><span></span><span></span></button></div>
+  </nav></header>
+  <main id="main" class="wrap">
+    <section class="case-hero" aria-labelledby="project-title"><a class="back-link" href="../../#projects">← Back to selected work</a><div class="case-heading"><div><p class="eyebrow">05 / WEB &amp; CAMERA HARDWARE</p><h1 id="project-title">Crock<br>Security<span class="accent">.</span></h1></div><p class="case-lead">A multi-camera security system that brings live viewing, recorded playback, and AI-generated activity summaries into one web application.</p></div><dl class="case-facts"><div><dt>PLATFORM</dt><dd>Web · Raspberry Pi cameras</dd></div><div><dt>PROJECT</dt><dd>Team collaboration · Fall 2026</dd></div><div><dt>MY CONTRIBUTIONS</dt><dd>Frontend · Camera hardware · Firebase authentication · Tailscale</dd></div></dl></section>
+    <figure class="case-screenshot"><div class="case-image crock"><img src="../../assets/images/crock-security-clips.png" alt="Crock Security Clips page showing Camera1, a recording date of November 16, 2026, and guidance when no recordings match" width="1741" height="837"></div><figcaption>The Clips interface: choose a camera and recording date, with guidance when no completed recordings are available.</figcaption></figure>
+    <div class="case-content"><aside class="case-sidebar"><a class="button button-primary" href="https://github.com/BrunoGDZZ/CrockSecurity-26" target="_blank" rel="noopener">Explore the source <span aria-hidden="true">↗</span></a><p>My work focused on the user interface, physical cameras, sign-in, and private network connectivity.</p></aside><article class="case-prose">
+      <h2>Finding the footage that matters</h2><p>Reviewing continuous recordings from several cameras takes time. Crock Security brings camera feeds, recorded clips, and activity descriptions together so users can find relevant footage in one place.</p><p>The team’s system combines a React and TypeScript frontend with a Python and FastAPI backend. Raspberry Pi cameras send video through MediaMTX, while a server-side AI pipeline describes activity and supports natural-language event search.</p>
+      <h2>My contributions</h2><ul><li><strong>Frontend.</strong> Worked on the React and TypeScript web interface for navigating the camera system and reviewing footage.</li><li><strong>Camera hardware.</strong> Worked on the Raspberry Pi camera hardware used to bring physical video feeds into the system.</li><li><strong>Firebase authentication.</strong> Worked on the Firebase Authentication integration for user sign-in. The project uses Google sign-in and backend token verification.</li><li><strong>Tailscale.</strong> Worked on private network connectivity between the cameras, server, and viewers.</li></ul>
+      <h2>From cameras to the browser</h2><p>Raspberry Pi cameras publish H.264 video over RTSP to MediaMTX, which serves WebRTC live streams and saves recordings. The web application brings together live viewing, clip playback, and event review.</p><p>The wider project also includes person and animal detection, locally generated activity descriptions, and semantic search backed by PostgreSQL and pgvector. Those features provide context for the frontend and camera integration I worked on.</p>
+      <h2>Interface details</h2><p>The Clips page lets users choose a camera and recording date before browsing available recordings. When there are no matching clips, the page explains the empty result and suggests trying another date or camera.</p>
+      <h2>Toolkit</h2><ul class="tags" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>Vite</li><li>Firebase Authentication</li><li>Raspberry Pi</li><li>Tailscale</li></ul>
+    </article></div>
+    <div class="case-next"><span>BACK TO THE WORK</span><a href="../auction6/">Auction 6 ↗</a></div>
+  </main><footer class="site-footer wrap"><p>© <span data-year>2026</span> Bruno Garbuio De Souza</p><a href="../../#contact">Contact ↗</a></footer>
+</body>
+</html>
